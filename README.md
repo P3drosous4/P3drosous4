@@ -27,17 +27,6 @@
 
 ---
 
-## 🚀 Projetos em destaque
-
-| Projeto | O que faz | Tecnologias |
-| :--- | :--- | :--- |
-| ⚽ [**Copa_manager**](https://github.com/P3drosous4/Copa_manager) | Gerenciador da Copa do Mundo 2026 no terminal: seleções, jogadores, partidas e classificação por grupo, com dados salvos em arquivo. | Python · Tabulate |
-| 🌡️ [**Projeto-mnr**](https://github.com/P3drosous4/Projeto-mnr) | Monitoramento de sala com ESP32: temperatura, umidade e qualidade do ar, enviados para o Thinger.io e para o Godot via UDP. | C++ · PlatformIO · ESP32 |
-| 🧩 [**P.O.O**](https://github.com/P3drosous4/P.O.O) | Exercícios e projetos da disciplina de Programação Orientada a Objetos. | TypeScript |
-| 📚 [**Atividades**](https://github.com/P3drosous4/Atividades) | Resoluções das atividades do curso de ADS. | Python |
-
----
-
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
