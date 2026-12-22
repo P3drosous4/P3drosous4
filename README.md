@@ -1,109 +1,64 @@
+<div align="center">
 
+# 👋 Olá, eu sou Pedro Sousa
+
+### 🎓 Estudante de Análise e Desenvolvimento de Sistemas · 💻 Pesquisador/Desenvolvedor no LABIRAS (IFPI)
+
+</div>
+
+---
+
+## 👨‍💻 Sobre mim
+
+- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no **IFPI – Campus Teresina Central**
+- 🔬 Atuo como pesquisador/desenvolvedor no **LABIRAS (IFPI)**
+- 🧠 Interesses: **algoritmos, estruturas de dados, programação orientada a objetos, Python, C++ e IoT**
+- 📍 Teresina – PI, Brasil
+
+---
+
+## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
 
-# 👨‍💻 Pedro Sousa
-
-### 🚀 Estudante de Análise e Desenvolvimento de Sistemas
-
-
-</div>
+<img src="https://skillicons.dev/icons?i=python,cpp,arduino,ts,git,github,vscode&perline=7" alt="Python, C++, Arduino, TypeScript, Git, GitHub e VS Code" />
 
 </div>
 
 ---
 
-# 💻 Sobre mim
+## 🚀 Projetos em destaque
 
-Estou atualmente no 2º período da faculdade e atuo como pesquisador/desenvolvedor no **Labiras (IFPI)**. Meu foco está em dominar algoritmos, desenvolvimento de software com Python e o ecossistema de Internet das Coisas (IoT).
+| Projeto | O que faz | Tecnologias |
+| :--- | :--- | :--- |
+| ⚽ [**Copa_manager**](https://github.com/P3drosous4/Copa_manager) | Gerenciador da Copa do Mundo 2026 no terminal: seleções, jogadores, partidas e classificação por grupo, com dados salvos em arquivo. | Python · Tabulate |
+| 🌡️ [**Projeto-mnr**](https://github.com/P3drosous4/Projeto-mnr) | Monitoramento de sala com ESP32: temperatura, umidade e qualidade do ar, enviados para o Thinger.io e para o Godot via UDP. | C++ · PlatformIO · ESP32 |
+| 🧩 [**P.O.O**](https://github.com/P3drosous4/P.O.O) | Exercícios e projetos da disciplina de Programação Orientada a Objetos. | TypeScript |
+| 📚 [**Atividades**](https://github.com/P3drosous4/Atividades) | Resoluções das atividades do curso de ADS. | Python |
 
 ---
 
-# 🚀 Tecnologias
+## 📊 Estatísticas do GitHub
 
 <div align="center">
 
-<a href="https://www.python.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=python" height="60"/>
-</a>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=P3drosous4&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&rank_icon=github" alt="Estatísticas do GitHub de Pedro Sousa" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P3drosous4&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&langs_count=8" alt="Linguagens mais usadas" />
 
-<a href="https://isocpp.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=cpp" height="60"/>
-</a>
+<br/>
 
-<a href="https://www.arduino.cc/" target="_blank">
-<img src="https://skillicons.dev/icons?i=arduino" height="60"/>
-</a>
-
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=git" height="60"/>
-</a>
-
-<a href="https://github.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=github" height="60"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=P3drosous4&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 
 </div>
 
-
 ---
 
-# 🔥 Sequência de Contribuições
+## 📫 Contato
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=P3drosous4&theme=tokyonight&hide_border=true"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro%20Sousa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-sousa-0b8919409/)
+[![Gmail](https://img.shields.io/badge/Gmail-pedro10361%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedro10361@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-P3drosous4-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/P3drosous4)
 
 </div>
-
----
-
-# 📊 Estatísticas
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=P3drosous4&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 📫 Contato
-
-<table>
-<tr>
-<td>
-
-<a href="https://www.linkedin.com/in/pedro-sousa-0b8919409/" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" height="32" align="center"/>
-</a>
-
-</td>
-
-<td>
-
-**Pedro Sousa**
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-<a href="mailto:pedro10361@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="32" align="center"/>
-</a>
-
-</td>
-
-<td>
-
-**pedro10361@gmail.com**
-
-</td>
-</tr>
-
-</table>
-
-
-
