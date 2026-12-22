@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Olá, eu sou Pedro Sousa
+# Olá, meu nome é Pedro Sousa
 
 ### 🎓 Estudante de Análise e Desenvolvimento de Sistemas · 💻 Pesquisador/Desenvolvedor no LABIRAS (IFPI)
 
