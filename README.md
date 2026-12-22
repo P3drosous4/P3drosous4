@@ -13,7 +13,7 @@
 - 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no **IFPI – Campus Teresina Central**
 - 🔬 Atuo como pesquisador/desenvolvedor no **LABIRAS (IFPI)**
 - 🎯 Busco estágio em **desenvolvimento de software (back-end)**
-- 🧠 Interesses: **back-end (Python, POO, bancos de dados e SQL)** · **dados/BI (Power BI, DAX, Power Query e modelagem de dados)** · **IoT (ESP32, C++ e Godot)**
+- 🧠 Interesses: **back-end** · **dados/BI** · **IoT**
 - 📍 Teresina – PI, Brasil
 
 ---
